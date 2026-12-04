@@ -7,9 +7,14 @@ from datetime import datetime
 import os
 import csv
 import pyshorteners
-import colorsys
+
+#======================================================
+# Функции 
+#======================================================
 
 
+
+# Дополнительное окно 
 
 def history_open():
     root = tk.Toplevel()
@@ -44,6 +49,7 @@ def history_open():
                     tree.insert("", "end", values=(row[0], row[1], row[2]))
         
     root.mainloop()
+
 
 def open_vCard():
     win = tk.Toplevel()
@@ -244,17 +250,18 @@ def generate_qrcode():
     with open("data.csv", "a", encoding="utf-8", newline='') as f:
         writer = csv.writer(f)
         writer.writerow([now, url, "QR Code generated"])
-    
-    
 
+#==================================================================
+# Основное окно
+#==================================================================
 
 win = tk.Tk()
 win.title("QR Code Generator")
 win.geometry("600x700")
 win.resizable(False , False)
-win.configure(bg="#FFFEFE")
+win.configure(bg="#FFFFFF")
 
-label_url = tk.Label(win , text = "Enter URL :",bg = "#FFFEFE" ,font = ("Arial 14 bold") , borderwidth = 0, fg = "black")
+label_url = tk.Label(win , text = "Enter URL :",bg = "white" ,font = ("Arial 14 bold") , borderwidth = 0, fg = "black")
 label_url.pack(padx = 20,pady = 50)
 
 entry_url = ttk.Entry(win , font = ("Arial 14") , width = 40)
@@ -268,7 +275,7 @@ button_generate.pack(padx = 20,pady = 10)
 button_parsing = ttk.Button(win, text = "Parsing URL", command = parsing , width = 20)
 button_parsing.pack(padx = 20,pady = 10)
 
-button_history = ttk.Button(win, text = "History", command = history_open, width = 7)
+button_history = ttk.Button(win, text = "History", command = history_open, width = 19)
 button_history.place(x = 470,y = 50)
 
 button_short = ttk.Button(win, text = "Shorter URL" , command = short_url, width = 20)
@@ -280,13 +287,13 @@ button_vcard.pack(padx = 20, pady = 10)
 button_exit = ttk.Button(win, text = "Exit", command = win.destroy, width = 20)
 button_exit.pack(padx = 20,pady = 10)
 
-button_settings = ttk.Button(win, text = "Settings ⚙️", command = settings)
+button_settings = ttk.Button(win, text = "Settings", command = settings, width = 20)
 button_settings.place(x = 20,y = 50)
 
 
 
 
-label_qr = tk.Label(win, bg = "#000000")
+label_qr = tk.Label(win, bg = "#FFFFFF")
 label_qr.pack(padx = 20,pady = 10)
 
 
