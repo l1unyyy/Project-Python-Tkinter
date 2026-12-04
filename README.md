@@ -1,6 +1,5 @@
-<p align=«center»>
-  <img src=«assets/banner.png» alt=«Project Python Tkinter» width=«100%»>
-</p>
+<img width="1280" height="369" alt="изображение" src="https://github.com/user-attachments/assets/5cea7175-f953-4e9d-8e0f-101463037719" />
+
 
 # 🖥️ Project-Python-Tkinter
 
